@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Новая заявка</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body {
+            background-color: #e8f4f8;
+            font-family: Arial, sans-serif;
+        }
+        .navbar-top {
+            background-color: #4a90d9;
+            padding: 10px 0;
+        }
+        .navbar-top a {
+            color: white;
+            text-decoration: none;
+            padding: 8px 15px;
+            font-weight: bold;
+        }
+        .navbar-top a:hover {
+            background-color: #3a7bc8;
+            border-radius: 5px;
+        }
+        .box {
+            background: white;
+            border-radius: 10px;
+            padding: 25px;
+            max-width: 500px;
+            margin: 30px auto;
+            border: 2px solid #f8c8dc;
+        }
+        .btn-blue {
+            background-color: #4a90d9;
+            color: white;
+            border: none;
+            padding: 10px;
+            border-radius: 5px;
+            width: 100%;
+            font-weight: bold;
+        }
+        .btn-blue:hover {
+            background-color: #3a7bc8;
+            color: white;
+        }
+        h2 {
+            color: #4a90d9;
+            text-align: center;
+        }
+        .required {
+            color: #d4648c;
+        }
+        .pink-text {
+            color: #d4648c;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="navbar-top">
+        <div class="container">
+            <a href="account.html" style="font-size:18px;">Корочки.есть</a>
+            <a href="account.html">Мои заявки</a>
+            <a href="new-request.html">Новая заявка</a>
+            <a href="index.html" style="float:right;">Выйти</a>
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="box">
+            <h2>Новая заявка</h2>
+            <p style="text-align:center;color:#666;">Заполните форму</p>
+
+            <form onsubmit="alert('Заявка отправлена!'); return false;">
+                <div class="mb-3">
+                    <label class="form-label">Наименование курса <span class="required">*</span></label>
+                    <input type="text" class="form-control" value="Аналитика данных">
+                </div>
+                <div class="mb-3">
+                    <label class="form-label">Дата начала <span class="required">*</span></label>
+                    <input type="text" class="form-control" value="01.12.2026">
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label">Способ оплаты <span class="required">*</span></label>
+                    <div>
+                        <input type="radio" name="pay" checked> Наличными
+                    </div>
+                    <div>
+                        <input type="radio" name="pay"> Перевод по номеру телефона
+                    </div>
+                </div>
+
+                <button type="submit" class="btn-blue">Отправить</button>
+            </form>
+        </div>
+    </div>
+
+</body>
+</html>
